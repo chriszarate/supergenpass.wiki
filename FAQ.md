@@ -161,6 +161,14 @@ imperative. However (and perhaps obviously), a successful brute-force attack on
 one user of SuperGenPass has no effect on any other user.
 
 
+### Previous versions
+
+Previous versions are archived in the commit history of this repository. Links 
+are compiled on the [[previous versions]] wiki page. Please note that versions of
+SGP prior to 3.0 contained DOM vulnerabilities that made it theoretically 
+possible for master passwords to be intercepted.
+
+
 ### Acknowledgments and license
 
 SuperGenPass owes a great debt to Paul Johnston, who wrote the 
