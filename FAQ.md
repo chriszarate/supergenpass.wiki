@@ -52,13 +52,13 @@ password is then sent to the host page using HTML5 postMessage, where the
 bookmarklet verifies that it came from SuperGenPass.
 
 
-### Using a “secret”
+### Should I use a “secret” password?
 
-For extra protection, you should provide a “secret” using the advanced settings 
-of SuperGenPass. This will generate a unique [identicon][identicon] (based on 
-your secret) that you will see whenever you load SuperGenPass. If you don’t 
-recognize the identicon, that could be an indication that someone is trying to 
-intercept your master password.
+Yes! For extra protection, you should provide a “secret” password using the 
+advanced settings of SuperGenPass. This will generate a unique [identicon][identicon] 
+(based on your secret password) that you will see whenever you load SuperGenPass. 
+If you don’t recognize the identicon, that could be an indication that someone 
+is trying to intercept your master password.
 
 
 ### Is SuperGenPass safe?
