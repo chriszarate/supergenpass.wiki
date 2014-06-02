@@ -7,8 +7,10 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 * [Chrome extension][chrome] by Denis Sokolov
 * [Android app][android] by Steve Pomeroy
 * [Python module][python] by Vianney le Clément de Saint-Marcq
+* [Bash script][bash] by Ianzz
 
 [sgp-lib]: https://github.com/chriszarate/supergenpass-lib
 [android]: https://staticfree.info/projects/sgp/
 [python]: https://github.com/vianney/python-supergenpass
 [chrome]: https://chrome.google.com/webstore/detail/supergenpass-for-google-c/bmmmhbgdbpnbfefmacdlbpfgegcibkjo?hl=en
+[bash]: https://github.com/lanzz/bash-supergenpass
