@@ -1,0 +1,14 @@
+This repository contains the official implementation of SuperGenPass. The JavaScript code is made available as an NPM module in its own repository: [chriszarate/supergenpass-lib][sgp-lib].
+
+### Alternative implementations
+
+This is a list alternative implementations of SuperGenPass. These projects are not maintained or reviewed by me, but you may find them useful. If you maintain such a project, please add it to the list.
+
+* [Chrome extension][chrome] by Denis Sokolov
+* [Android app][android] by Steve Pomeroy
+* [Python module][python] by Vianney le Clément de Saint-Marcq
+
+[sgp-lib]: https://github.com/chriszarate/supergenpass-lib
+[android]: https://staticfree.info/projects/sgp/
+[python]: https://github.com/vianney/python-supergenpass
+[chrome]: https://chrome.google.com/webstore/detail/supergenpass-for-google-c/bmmmhbgdbpnbfefmacdlbpfgegcibkjo?hl=en
