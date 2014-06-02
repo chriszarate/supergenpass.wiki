@@ -161,6 +161,12 @@ imperative. However (and perhaps obviously), a successful brute-force attack on
 one user of SuperGenPass has no effect on any other user.
 
 
+### Other implementations
+
+A list of third-party SuperGenPass implementations, including apps for various 
+platforms, can be found on the [[implementations]] wiki page.
+
+
 ### Previous versions
 
 Previous versions are archived in the commit history of this repository. Links 
