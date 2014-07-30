@@ -5,6 +5,7 @@ This repository contains the official implementation of SuperGenPass. The JavaSc
 This is a list alternative implementations of SuperGenPass. These projects are not maintained or reviewed by me, but you may find them useful. If you maintain such a project, please add it to the list.
 
 * [Chrome extension][chrome] by Denis Sokolov
+* [Firefox extension][firefox] by Tim Anderson
 * [Android app][android] by Steve Pomeroy
 * [Python module][python] by Vianney le Clément de Saint-Marcq
 * [Bash script][bash] by Ianzz
@@ -13,4 +14,5 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [android]: https://staticfree.info/projects/sgp/
 [python]: https://github.com/vianney/python-supergenpass
 [chrome]: https://chrome.google.com/webstore/detail/supergenpass-for-google-c/bmmmhbgdbpnbfefmacdlbpfgegcibkjo?hl=en
+[firefox]https://addons.mozilla.org/ru/firefox/addon/hash-password-generator/
 [bash]: https://github.com/lanzz/bash-supergenpass
