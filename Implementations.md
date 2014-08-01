@@ -14,5 +14,5 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [android]: https://staticfree.info/projects/sgp/
 [python]: https://github.com/vianney/python-supergenpass
 [chrome]: https://chrome.google.com/webstore/detail/supergenpass-for-google-c/bmmmhbgdbpnbfefmacdlbpfgegcibkjo?hl=en
-[firefox]: https://addons.mozilla.org/ru/firefox/addon/hash-password-generator/
+[firefox]: https://addons.mozilla.org/firefox/addon/hash-password-generator/
 [bash]: https://github.com/lanzz/bash-supergenpass
