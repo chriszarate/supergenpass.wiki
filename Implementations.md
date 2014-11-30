@@ -11,6 +11,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 * [Bash script][bash] by Ianzz
 * [iOS app][ios] by Mark Smith
 * [Alfred workflow][alfred] by Mark Smith
+* [Golang cli port][gosgp] by Jochen Breuer + Mathias Gumz
 
 
 [sgp-lib]: https://github.com/chriszarate/supergenpass-lib
@@ -21,3 +22,4 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [bash]: https://github.com/lanzz/bash-supergenpass
 [ios]: http://appstore.com/ubergenpass
 [alfred]: http://camazotz.com/supergenpass-alfred
+[gosgp]: https://github.com/brejoc/gosgp
