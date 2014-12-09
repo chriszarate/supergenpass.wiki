@@ -12,6 +12,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 * [iOS app][ios] by Mark Smith
 * [Alfred workflow][alfred] by Mark Smith
 * [Golang cli port][gosgp] by Jochen Breuer + Mathias Gumz
+* [Portable C][csgp] by Mathias Gumz
 
 
 [sgp-lib]: https://github.com/chriszarate/supergenpass-lib
@@ -23,3 +24,4 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [ios]: http://appstore.com/ubergenpass
 [alfred]: http://camazotz.com/supergenpass-alfred
 [gosgp]: https://github.com/brejoc/gosgp
+[c]: https://github.com/mgumz/csgp
