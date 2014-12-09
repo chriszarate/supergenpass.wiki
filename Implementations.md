@@ -24,4 +24,4 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [ios]: http://appstore.com/ubergenpass
 [alfred]: http://camazotz.com/supergenpass-alfred
 [gosgp]: https://github.com/brejoc/gosgp
-[c]: https://github.com/mgumz/csgp
+[csgp]: https://github.com/mgumz/csgp
