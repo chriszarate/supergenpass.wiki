@@ -13,6 +13,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 * [Alfred workflow][alfred] by Mark Smith
 * [Golang cli port][gosgp] by Jochen Breuer + Mathias Gumz
 * [Portable C][csgp] by Mathias Gumz
+* [SailfishOS][sfos] by Jens Klingen
 
 
 [sgp-lib]: https://github.com/chriszarate/supergenpass-lib
@@ -25,3 +26,4 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [alfred]: http://camazotz.com/supergenpass-alfred
 [gosgp]: https://github.com/brejoc/gosgp
 [csgp]: https://github.com/mgumz/csgp
+[sfos]: https://github.com/jklingen/harbour-supersailpass
