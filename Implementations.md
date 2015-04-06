@@ -8,6 +8,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 * [Firefox extension][firefox] by Tim Anderson
 * [Android app][android] by Steve Pomeroy
 * [Python module][python] by Vianney le Clément de Saint-Marcq
+* [Ruby gem][ruby] by Rico Sta. Cruz
 * [Bash script][bash] by Ianzz
 * [iOS app][ios] by Mark Smith
 * [Alfred workflow][alfred] by Mark Smith
@@ -19,6 +20,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [sgp-lib]: https://github.com/chriszarate/supergenpass-lib
 [android]: https://staticfree.info/projects/sgp/
 [python]: https://github.com/vianney/python-supergenpass
+[ruby]: https://rubygems.org/gems/sgpass
 [chrome]: https://chrome.google.com/webstore/detail/supergenpass-for-google-c/bmmmhbgdbpnbfefmacdlbpfgegcibkjo?hl=en
 [firefox]: https://addons.mozilla.org/firefox/addon/hash-password-generator/
 [bash]: https://github.com/lanzz/bash-supergenpass
