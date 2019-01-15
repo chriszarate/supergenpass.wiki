@@ -15,6 +15,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 * [Golang cli port][gosgp] by Jochen Breuer + Mathias Gumz
 * [Portable C][csgp] by Mathias Gumz
 * [SailfishOS][sfos] by Jens Klingen
+* [hammerspoon spoon][hammerspoon_supergenpass] by jixiuf
 
 
 [sgp-lib]: https://github.com/chriszarate/supergenpass-lib
