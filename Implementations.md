@@ -29,5 +29,4 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [gosgp]: https://github.com/brejoc/gosgp
 [csgp]: https://github.com/mgumz/csgp
 [sfos]: https://github.com/jklingen/harbour-supersailpass
-
-[hammerspoon_supergenpass]:https://github.com/jixiuf/hammerspoon_supergenpass
+[hammerspoon_supergenpass]: https://github.com/jixiuf/hammerspoon_supergenpass
