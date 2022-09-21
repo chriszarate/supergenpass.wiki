@@ -16,6 +16,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 * [Portable C][csgp] by Mathias Gumz
 * [SailfishOS][sfos] by Jens Klingen
 * [hammerspoon spoon][hammerspoon_supergenpass] by jixiuf
+* [RustGenPass Rust application][rustgenpass] by Olle Wreede
 
 
 [sgp-lib]: https://github.com/chriszarate/supergenpass-lib
@@ -31,3 +32,4 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [csgp]: https://github.com/mgumz/csgp
 [sfos]: https://github.com/jklingen/harbour-supersailpass
 [hammerspoon_supergenpass]: https://github.com/jixiuf/hammerspoon_supergenpass
+[rustgenpass]: https://github.com/ollej/rustgenpass
