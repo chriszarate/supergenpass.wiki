@@ -6,6 +6,7 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 
 * [Chrome extension][chrome] by Denis Sokolov
 * [Firefox extension][firefox] by Tim Anderson
+* [Raycast extension][raycast] by Vladyslav Krokhin
 * [Android app][android] by Steve Pomeroy
 * [Python module][python] by Vianney le Clément de Saint-Marcq
 * [Ruby gem][ruby] by Rico Sta. Cruz
@@ -33,3 +34,4 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [sfos]: https://github.com/jklingen/harbour-supersailpass
 [hammerspoon_supergenpass]: https://github.com/jixiuf/hammerspoon_supergenpass
 [rustgenpass]: https://github.com/ollej/rustgenpass
+[raycast]: https://github.com/raycast/extensions/tree/main/extensions/superpassgen
