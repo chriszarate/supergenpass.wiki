@@ -5,7 +5,7 @@ This repository contains the official implementation of SuperGenPass. The JavaSc
 This is a list alternative implementations of SuperGenPass. These projects are not maintained or reviewed by me, but you may find them useful. If you maintain such a project, please add it to the list.
 
 * [Chrome extension][chrome] by Denis Sokolov
-* [Firefox extension][firefox] by Tim Anderson
+* Firefox extensions - [MySuperGenPass](https://addons.mozilla.org/en-GB/firefox/addon/mysupergenpass/) by verylazyguy; [SuperGenPass Context Menu](https://addons.mozilla.org/en-GB/firefox/addon/supergenpass-context-menu/) by Patrik Dudits
 * [Raycast extension][raycast] by Vladyslav Krokhin
 * [Android app][android] by Steve Pomeroy
 * [Python module][python] by Vianney le Clément de Saint-Marcq
@@ -25,7 +25,6 @@ This is a list alternative implementations of SuperGenPass. These projects are n
 [python]: https://github.com/vianney/python-supergenpass
 [ruby]: https://rubygems.org/gems/sgpass
 [chrome]: https://chrome.google.com/webstore/detail/supergenpass-for-google-c/bmmmhbgdbpnbfefmacdlbpfgegcibkjo?hl=en
-[firefox]: https://addons.mozilla.org/firefox/addon/hash-password-generator/
 [bash]: https://github.com/lanzz/bash-supergenpass
 [ios]: http://appstore.com/ubergenpass
 [alfred]: http://camazotz.com/supergenpass-alfred
